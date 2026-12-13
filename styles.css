@@ -196,6 +196,9 @@ h3 { font-size: 1.45rem; }
 .connect-links a:hover span { color: #087f74; }
 .connect-links span { font-family: Georgia,serif; font-size: 1.3rem; }
 .connect-links small { color: #71858f; font-size: .78rem; text-align: right; }
+.connect-links .preferred-contact { padding-inline: 16px; background: var(--teal-soft); border-top: 3px solid #087f74; }
+.connect-links .preferred-contact span { color: #087f74; }
+.connect-links .preferred-contact small { color: #087f74; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
 
 .site-footer { padding: 42px 0; color: #9db2bc; background: var(--navy); }
 .footer-layout { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; }
