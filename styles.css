@@ -158,16 +158,29 @@ h3 { font-size: 1.45rem; }
 .impact-facts span { color: var(--ink-soft); font-size: .72rem; line-height: 1.35; }
 
 .practice-section { color: var(--white); background: var(--navy-2); }
-.practice-layout { display: grid; grid-template-columns: .72fr 1.28fr; gap: 80px; align-items: start; }
 .practice-section .section-heading > p:last-child { color: #a9bdc7; }
-.practice-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 18px; }
-.practice-card { min-height: 310px; padding: 32px; border: 1px solid rgba(255,255,255,.12); border-radius: var(--radius-md); background: rgba(255,255,255,.045); }
-.practice-tag { display: block; margin-bottom: 70px; color: var(--teal); font-size: .74rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
-.practice-card h3 { font-family: Georgia,serif; font-size: 1.8rem; font-weight: 500; }
-.practice-card p { margin-top: 12px; color: #b9cad2; }
+.art-gallery { display: grid; grid-template-columns: minmax(0,.88fr) minmax(0,1.12fr); gap: 20px; align-items: start; margin-top: 56px; }
+.art-panel { overflow: hidden; color: var(--white); background: rgba(255,255,255,.045); border: 1px solid rgba(255,255,255,.12); border-radius: var(--radius-md); text-decoration: none; transition: transform .2s ease,border-color .2s ease,box-shadow .2s ease; }
+.art-panel:hover, .art-panel:focus-visible { transform: translateY(-5px); border-color: rgba(45,206,188,.65); box-shadow: 0 22px 50px rgba(0,0,0,.25); }
+.art-panel img { width: 100%; height: auto; background: #f5f3ef; }
+.art-panel-caption { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; padding: 22px 24px 24px; }
+.art-panel-caption > span, .art-panel-caption strong, .art-panel-caption small { display: block; }
+.art-panel-caption strong { font-family: Georgia,serif; font-size: 1.55rem; font-weight: 500; }
+.art-panel-caption small { margin-top: 5px; color: #a9bdc7; font-size: .8rem; }
+.art-panel-caption em { flex-shrink: 0; color: var(--teal); font-size: .76rem; font-style: normal; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.practice-tag { display: block; margin-bottom: 16px; color: #087f74; font-size: .74rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 .practice-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
 .practice-actions a { padding: 7px 11px; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; color: var(--white); text-decoration: none; font-size: .78rem; }
 .practice-actions a:hover, .practice-actions a:focus-visible { color: var(--navy); background: var(--teal); border-color: var(--teal); }
+
+.embodiment-section { background: #eef3f5; }
+.embodiment-layout { display: grid; grid-template-columns: .72fr 1.28fr; gap: 80px; align-items: start; }
+.embodiment-grid { display: grid; gap: 18px; }
+.embodiment-card { display: grid; grid-template-columns: 82px 1fr; gap: 28px; align-items: center; min-height: 190px; padding: 30px; border: 1px solid #c7d4da; border-radius: var(--radius-md); background: var(--white); }
+.embodiment-mark { display: grid; place-items: center; width: 72px; height: 72px; color: var(--white); background: var(--navy); border-radius: 50%; font-family: Georgia,serif; font-size: 1.75rem; }
+.embodiment-card:nth-child(2) .embodiment-mark { color: var(--navy); background: var(--teal); }
+.embodiment-card h3 { font-family: Georgia,serif; font-size: 1.8rem; font-weight: 500; }
+.embodiment-card p { margin: 10px 0 0; color: var(--ink-soft); }
 
 .current-section { padding: 80px 0; background: var(--paper); }
 .current-card { padding: clamp(36px,7vw,90px); color: var(--white); background: linear-gradient(135deg,#087f74 0%,#0b4b58 100%); border-radius: 36px; box-shadow: var(--shadow); }
@@ -201,7 +214,7 @@ h3 { font-size: 1.45rem; }
   .card-symbol { margin-bottom: 46px; }
   .role-grid { grid-template-columns: 1fr 1fr; }
   .role-card { min-height: 240px; }
-  .intro-layout, .leadership-layout, .impact-layout, .practice-layout, .connect-layout { gap: 50px; }
+  .intro-layout, .leadership-layout, .impact-layout, .embodiment-layout, .connect-layout { gap: 50px; }
 }
 @media (max-width: 800px) {
   :root { --shell: min(100% - 28px,680px); }
@@ -217,8 +230,9 @@ h3 { font-size: 1.45rem; }
   .hero-portrait-wrap { max-width: 260px; justify-self: start; margin: 20px 0 30px; }
   .evidence-grid { grid-template-columns: 1fr 1fr; }
   .evidence-grid > div { border-bottom: 1px solid rgba(255,255,255,.1); }
-  .intro-layout, .leadership-layout, .technical-layout, .impact-layout, .practice-layout, .connect-layout { grid-template-columns: 1fr; }
-  .practice-grid { max-width: 680px; }
+  .intro-layout, .leadership-layout, .technical-layout, .impact-layout, .embodiment-layout, .connect-layout { grid-template-columns: 1fr; }
+  .art-gallery { grid-template-columns: 1fr; }
+  .art-panel-memory { max-width: 620px; }
   .work-item { grid-template-columns: 80px 1fr; }
   .work-item > a { grid-column: 2; }
   .technical-layout { gap: 50px; }
@@ -244,9 +258,9 @@ h3 { font-size: 1.45rem; }
   .cert-card > span { width: 44px; height: 44px; }
   .book-card { grid-template-columns: 1fr; }
   .impact-facts { grid-template-columns: 1fr; }
-  .practice-grid { grid-template-columns: 1fr; }
-  .practice-card { min-height: 250px; }
-  .practice-tag { margin-bottom: 42px; }
+  .art-panel-caption { align-items: flex-start; flex-direction: column; gap: 12px; padding: 18px; }
+  .embodiment-card { grid-template-columns: 58px 1fr; gap: 18px; padding: 22px; }
+  .embodiment-mark { width: 54px; height: 54px; font-size: 1.35rem; }
   .current-card { border-radius: 24px; }
   .connect-links a { flex-direction: column; gap: 3px; }
   .connect-links small { text-align: left; }
