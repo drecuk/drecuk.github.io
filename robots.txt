@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drecuk.github.io/sitemap.xml
