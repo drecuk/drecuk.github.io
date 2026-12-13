@@ -183,8 +183,8 @@ h3 { font-size: 1.45rem; }
 .embodiment-card:nth-child(2) .embodiment-mark { color: var(--navy); background: var(--teal); }
 .embodiment-card h3 { font-family: Georgia,serif; font-size: 1.8rem; font-weight: 500; }
 .embodiment-card p { margin: 10px 0 0; color: var(--ink-soft); }
-.embodiment-photo { width: 100%; margin: 0; overflow: hidden; border-radius: var(--radius-md); background: #d5dfe6; }
-.embodiment-photo img { width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: contain; }
+.embodiment-photo { width: 60%; justify-self: end; margin: 0; overflow: hidden; border-radius: var(--radius-md); background: #d5dfe6; }
+.embodiment-photo img { display: block; width: 100%; max-width: 100%; height: auto; }
 
 .current-section { padding: 80px 0; background: var(--paper); }
 .current-card { padding: clamp(36px,7vw,90px); color: var(--white); background: linear-gradient(135deg,#087f74 0%,#0b4b58 100%); border-radius: 36px; box-shadow: var(--shadow); }
