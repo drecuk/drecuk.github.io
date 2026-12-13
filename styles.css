@@ -174,7 +174,7 @@ h3 { font-size: 1.45rem; }
 .practice-actions a:hover, .practice-actions a:focus-visible { color: var(--navy); background: var(--teal); border-color: var(--teal); }
 
 .embodiment-section { background: #eef3f5; }
-.embodiment-layout { display: grid; grid-template-columns: minmax(0,1.08fr) minmax(300px,.72fr); gap: 40px; align-items: stretch; }
+.embodiment-layout { display: grid; grid-template-columns: minmax(0,1.08fr) minmax(300px,.72fr); gap: 40px; align-items: start; }
 .embodiment-content { display: flex; flex-direction: column; }
 .embodiment-content .section-heading { max-width: 680px; }
 .embodiment-grid { display: grid; gap: 18px; margin-top: 44px; }
@@ -183,8 +183,8 @@ h3 { font-size: 1.45rem; }
 .embodiment-card:nth-child(2) .embodiment-mark { color: var(--navy); background: var(--teal); }
 .embodiment-card h3 { font-family: Georgia,serif; font-size: 1.8rem; font-weight: 500; }
 .embodiment-card p { margin: 10px 0 0; color: var(--ink-soft); }
-.embodiment-photo { min-height: 100%; margin: 0; overflow: hidden; border-radius: var(--radius-md); background: #d5dfe6; }
-.embodiment-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.embodiment-photo { width: 100%; margin: 0; overflow: hidden; border-radius: var(--radius-md); background: #d5dfe6; }
+.embodiment-photo img { width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: contain; }
 
 .current-section { padding: 80px 0; background: var(--paper); }
 .current-card { padding: clamp(36px,7vw,90px); color: var(--white); background: linear-gradient(135deg,#087f74 0%,#0b4b58 100%); border-radius: 36px; box-shadow: var(--shadow); }
@@ -240,8 +240,6 @@ h3 { font-size: 1.45rem; }
   .intro-layout, .leadership-layout, .technical-layout, .impact-layout, .embodiment-layout, .connect-layout { grid-template-columns: 1fr; }
   .art-gallery { grid-template-columns: 1fr; }
   .art-panel-memory { max-width: 620px; }
-  .embodiment-photo { min-height: 0; }
-  .embodiment-photo img { height: auto; }
   .work-item { grid-template-columns: 80px 1fr; }
   .work-item > a { grid-column: 2; }
   .technical-layout { gap: 50px; }
