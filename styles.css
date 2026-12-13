@@ -42,8 +42,7 @@ h3 { font-size: 1.45rem; }
 .hero-layout { position: relative; display: grid; grid-template-columns: minmax(0,1.25fr) minmax(330px,.75fr); gap: 76px; align-items: center; }
 .eyebrow, .kicker { margin: 0 0 22px; color: #087f74; font-size: .79rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
 .hero .eyebrow { color: var(--teal); }
-.hero h1 { max-width: 780px; font-size: clamp(4rem,7.3vw,7.1rem); }
-.hero h1 span { display: inline-block; color: var(--teal); font-family: Inter,ui-sans-serif,sans-serif; font-size: .22em; font-weight: 800; letter-spacing: .08em; vertical-align: top; margin: .5em 0 0 .15em; }
+.hero h1 { max-width: 780px; font-size: clamp(3.4rem,5.7vw,5.65rem); }
 .hero-role { margin: 28px 0 0; color: #b9cad2; font-weight: 650; font-size: 1.02rem; }
 .hero-statement { max-width: 770px; margin: 34px 0 0; color: #e9f0f3; font-family: Georgia,"Times New Roman",serif; font-size: clamp(1.35rem,2.2vw,1.85rem); line-height: 1.5; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 36px 0; }
@@ -59,8 +58,8 @@ h3 { font-size: 1.45rem; }
 .discipline-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .discipline-list li { padding: 7px 11px; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; color: #b9cad2; font-size: .78rem; }
 .hero-portrait-wrap { position: relative; max-width: 440px; justify-self: end; }
-.portrait-frame { padding: 13px; border: 1px solid rgba(255,255,255,.22); border-radius: 44% 44% 20% 20%; background: linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.025)); box-shadow: 0 42px 90px rgba(0,0,0,.35); }
-.hero-portrait { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 42% 42% 18% 18%; filter: saturate(.92) contrast(1.03); }
+.portrait-frame { overflow: hidden; }
+.hero-portrait { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 22%; filter: saturate(.96) contrast(1.03); }
 .portrait-caption { position: absolute; left: -44px; bottom: -30px; width: min(310px,90%); padding: 18px 20px; color: var(--navy); background: var(--white); border-radius: 14px; box-shadow: var(--shadow); }
 .portrait-caption span, .portrait-caption strong { display: block; }
 .portrait-caption span { color: #637783; font-size: .75rem; text-transform: uppercase; letter-spacing: .09em; }
@@ -215,7 +214,7 @@ h3 { font-size: 1.45rem; }
 }
 @media (max-width: 560px) {
   h2 { font-size: 2.55rem; }
-  .hero h1 { font-size: 3.7rem; }
+  .hero h1 { font-size: 3.05rem; }
   .hero-statement { font-size: 1.25rem; }
   .brand-name { display: none; }
   .hero-actions, .scholarship-actions > div { align-items: stretch; flex-direction: column; }
